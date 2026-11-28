@@ -15,7 +15,7 @@ jobs:
       contents: read
       packages: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Log in to GitHub Container Registry
         uses: docker/login-action@v3
@@ -37,7 +37,7 @@ jobs:
     needs: build-and-push
     runs-on: self-hosted
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Terraform Apply Dev
         shell: pwsh
         working-directory: infra/envs/dev
@@ -58,7 +58,7 @@ jobs:
     needs: deploy-dev
     runs-on: self-hosted
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Terraform Apply UAT
         shell: pwsh
         working-directory: infra/envs/uat
@@ -80,7 +80,7 @@ jobs:
     runs-on: self-hosted
     environment: production
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Terraform Apply Prod
         shell: pwsh
         working-directory: infra/envs/prod
