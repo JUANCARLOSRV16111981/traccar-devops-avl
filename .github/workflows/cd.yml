@@ -39,18 +39,18 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Terraform Apply Dev
-        shell: powershell 
+        shell: powershell
         working-directory: infra/envs/dev
         env:
           TF_VAR_db_password: ${{ secrets.DEV_DB_PASSWORD }}
-          TF_VAR_traccar_image: traccar/traccar:latest
+          TF_VAR_traccar_image: ${{ env.IMAGE_NAME }}:${{ github.sha }}
         run: |
           terraform init
-          terraform apply -auto-approve
+          terraform apply -auto-approve -state=C:\tfstate\dev.tfstate
       - name: Smoke Test Dev (Bonus B2)
-        shell: powershell 
+        shell: powershell
         run: |
-          Start-Sleep -Seconds 15
+          Start-Sleep -Seconds 30
           curl.exe -f http://localhost:8081/api/server
 
   deploy-uat:
@@ -60,18 +60,18 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Terraform Apply UAT
-        shell: powershell 
+        shell: powershell
         working-directory: infra/envs/uat
         env:
           TF_VAR_db_password: ${{ secrets.UAT_DB_PASSWORD }}
-          TF_VAR_traccar_image: traccar/traccar:latest
+          TF_VAR_traccar_image: ${{ env.IMAGE_NAME }}:${{ github.sha }}
         run: |
           terraform init
-          terraform apply -auto-approve
+          terraform apply -auto-approve -state=C:\tfstate\uat.tfstate
       - name: Smoke Test UAT (Bonus B2)
-        shell: powershell 
+        shell: powershell
         run: |
-          Start-Sleep -Seconds 15
+          Start-Sleep -Seconds 30
           curl.exe -f http://localhost:8082/api/server
 
   deploy-prod:
@@ -82,18 +82,16 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Terraform Apply Prod
-        shell: powershell 
+        shell: powershell
         working-directory: infra/envs/prod
         env:
           TF_VAR_db_password: ${{ secrets.PROD_DB_PASSWORD }}
-          TF_VAR_traccar_image: traccar/traccar:latest
+          TF_VAR_traccar_image: ${{ env.IMAGE_NAME }}:${{ github.sha }}
         run: |
           terraform init
-          terraform apply -auto-approve
+          terraform apply -auto-approve -state=C:\tfstate\prod.tfstate
       - name: Smoke Test Prod (Bonus B2)
-        shell: powershell 
+        shell: powershell
         run: |
-          Start-Sleep -Seconds 15
+          Start-Sleep -Seconds 30
           curl.exe -f http://localhost:8080/api/server
-
-
