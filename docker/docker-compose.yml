@@ -7,14 +7,20 @@ services:
       POSTGRES_USER: traccar
       POSTGRES_PASSWORD: traccarpass
     ports:
-      - "5432:5432"
+      - "5433:5432"
 
   traccar:
     image: traccar/traccar:latest
     container_name: traccar
+    restart: unless-stopped
     depends_on:
       - postgres
     ports:
-      - "8082:8082"
-    volumes:
-      - ./traccar.xml:/opt/traccar/conf/traccar.xml
+      - "8085:8082"
+      - "5058:5055"
+    environment:
+      CONFIG_USE_ENVIRONMENT_VARIABLES: "true"
+      DATABASE_DRIVER: "org.postgresql.Driver"
+      DATABASE_URL: "jdbc:postgresql://postgres:5432/traccar"
+      DATABASE_USER: "traccar"
+      DATABASE_PASSWORD: "traccarpass"
