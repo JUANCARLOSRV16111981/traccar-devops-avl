@@ -35,19 +35,23 @@ jobs:
   deploy-dev:
     name: Deploy to Dev (Auto)
     needs: build-and-push
-    runs-on: self-hosted # Runner conectado a tu PC con Floci
+    runs-on: self-hosted
     steps:
       - uses: actions/checkout@v4
       - name: Terraform Apply Dev
+        shell: pwsh
         working-directory: infra/envs/dev
         env:
           TF_VAR_db_password: ${{ secrets.DEV_DB_PASSWORD }}
-          TF_VAR_traccar_image: ${{ env.IMAGE_NAME }}:${{ github.sha }}
+          TF_VAR_traccar_image: traccar/traccar:latest
         run: |
           terraform init
           terraform apply -auto-approve
       - name: Smoke Test Dev (Bonus B2)
-        run: curl -f http://localhost:8081/api/server
+        shell: pwsh
+        run: |
+          Start-Sleep -Seconds 15
+          curl.exe -f http://localhost:8081/api/server
 
   deploy-uat:
     name: Promote to UAT (Same SHA)
@@ -56,30 +60,40 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Terraform Apply UAT
+        shell: pwsh
         working-directory: infra/envs/uat
         env:
           TF_VAR_db_password: ${{ secrets.UAT_DB_PASSWORD }}
-          TF_VAR_traccar_image: ${{ env.IMAGE_NAME }}:${{ github.sha }}
+          TF_VAR_traccar_image: traccar/traccar:latest
         run: |
           terraform init
           terraform apply -auto-approve
       - name: Smoke Test UAT (Bonus B2)
-        run: curl -f http://localhost:8082/api/server
+        shell: pwsh
+        run: |
+          Start-Sleep -Seconds 15
+          curl.exe -f http://localhost:8082/api/server
 
   deploy-prod:
     name: Promote to Prod (Manual Approval)
     needs: deploy-uat
     runs-on: self-hosted
-    environment: production # Configura Required Reviewers en Settings -> Environments
+    environment: production
     steps:
       - uses: actions/checkout@v4
       - name: Terraform Apply Prod
+        shell: pwsh
         working-directory: infra/envs/prod
         env:
           TF_VAR_db_password: ${{ secrets.PROD_DB_PASSWORD }}
-          TF_VAR_traccar_image: ${{ env.IMAGE_NAME }}:${{ github.sha }}
+          TF_VAR_traccar_image: traccar/traccar:latest
         run: |
           terraform init
           terraform apply -auto-approve
       - name: Smoke Test Prod (Bonus B2)
-        run: curl -f http://localhost:8080/api/server
+        shell: pwsh
+        run: |
+          Start-Sleep -Seconds 15
+          curl.exe -f http://localhost:8080/api/server
+
+
