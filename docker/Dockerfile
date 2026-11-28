@@ -1,0 +1,2 @@
+﻿FROM traccar/traccar:latest
+ENV CONFIG_USE_ENVIRONMENT_VARIABLES=true

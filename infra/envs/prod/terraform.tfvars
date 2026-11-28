@@ -1,0 +1,9 @@
+environment             = "prod"
+db_name                 = "traccar"
+db_user                 = "traccar"
+allocated_storage       = 50
+backup_retention_period = 7
+web_port                = 8080
+gps_port                = 5055
+cpu                     = "1024"
+memory                  = "2048"

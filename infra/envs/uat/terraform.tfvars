@@ -1,0 +1,9 @@
+environment             = "uat"
+db_name                 = "traccar"
+db_user                 = "traccar"
+allocated_storage       = 20
+backup_retention_period = 3
+web_port                = 8082
+gps_port                = 5057
+cpu                     = "512"
+memory                  = "1024"

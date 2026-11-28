@@ -1,0 +1,13 @@
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars.json
+*.sql
+*.pdf
+*.exe
+*.zip
+.DS_Store
+
+*.zip
+*.pdf
+*.exe
