@@ -5,7 +5,7 @@ on:
     branches: [ main ]
 
 env:
-  IMAGE_NAME: ghcr.io/${{ github.repository_owner }}/traccar-avl
+  IMAGE_NAME: ghcr.io/juancarlosrv16111981/traccar-avl
 
 jobs:
   build-and-push:
