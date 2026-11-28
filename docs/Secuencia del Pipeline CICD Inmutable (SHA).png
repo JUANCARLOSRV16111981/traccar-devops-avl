@@ -1,0 +1,219 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1598.92 776.8" width="1598.92" height="776.8" id="m1ac1a2__root" data-diagram-type="sequence">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge--dashed .m-path,.mercat .m-edge--dashed{stroke-dasharray:5 4}.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}.mercat .t-caption{font-size:10px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m1ac1a2__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m1ac1a2__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#m1ac1a2__root .seq-actor-icon-bg{fill:none;stroke:var(--m-line);stroke-width:1.5px}#m1ac1a2__root .seq-actor-icon-line{fill:none;stroke:var(--m-line);stroke-width:1.5px}#m1ac1a2__root .seq-lifeline&gt;.m-path{fill:none;stroke:var(--m-line);stroke-width:0.75px;stroke-dasharray:6 4}#m1ac1a2__root .seq-number-bg{fill:var(--m-line);stroke:var(--m-bg);stroke-width:1px}#m1ac1a2__root .seq-number{fill:var(--m-bg)}</style>
+  <g class="mercat mercat-sequence">
+    <defs>
+      <marker id="m1ac1a2__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g>
+      <g class="seq-lifeline">
+        <line x1="97.36" y1="92.45" x2="97.36" y2="684.35" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="325.75" y1="70" x2="325.75" y2="684.35" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="689.99" y1="70" x2="689.99" y2="684.35" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="920.05" y1="70" x2="920.05" y2="684.35" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="1211.56" y1="70" x2="1211.56" y2="684.35" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="1481.84" y1="92.45" x2="1481.84" y2="684.35" class="m-path"/>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__Dev__GH__0" data-role="connector">
+        <path d="M 97.36 131.75 L 325.75 131.75" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="211.56" y="119.6" class="m-label t-edge" text-anchor="middle">Abre Pull Request hacia main</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="97.36" cy="131.75" r="9" class="seq-number-bg"/>
+          <text x="97.36" y="131.75" class="m-label seq-number t-caption" text-anchor="middle">1</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__GH__CI__0" data-role="connector">
+        <path d="M 325.75 175.05 L 689.99 175.05" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="507.87" y="162.9" class="m-label t-edge" text-anchor="middle">Ejecuta fmt, validate, Checkov y Trivy</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="325.75" cy="175.05" r="9" class="seq-number-bg"/>
+          <text x="325.75" y="175.05" class="m-label seq-number t-caption" text-anchor="middle">2</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="m1ac1a2__edge__CI__GH__0" data-role="connector">
+        <path d="M 689.99 218.35 L 325.75 218.35" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="507.87" y="206.2" class="m-label t-edge" text-anchor="middle">Checks aprobados (2/2)</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="689.99" cy="218.35" r="9" class="seq-number-bg"/>
+          <text x="689.99" y="218.35" class="m-label seq-number t-caption" text-anchor="middle">3</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__Dev__GH__1" data-role="connector">
+        <path d="M 97.36 261.65 L 325.75 261.65" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="211.56" y="249.5" class="m-label t-edge" text-anchor="middle">Merge Pull Request a main</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="97.36" cy="261.65" r="9" class="seq-number-bg"/>
+          <text x="97.36" y="261.65" class="m-label seq-number t-caption" text-anchor="middle">4</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__GH__GHCR__0" data-role="connector">
+        <path d="M 325.75 304.95 L 920.05 304.95" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="507.87" y="292.8" class="m-label t-edge" text-anchor="middle">Construye y publica imagen con tag SHA (35c24db)</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="325.75" cy="304.95" r="9" class="seq-number-bg"/>
+          <text x="325.75" y="304.95" class="m-label seq-number t-caption" text-anchor="middle">5</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__GH__Runner__0" data-role="connector">
+        <path d="M 325.75 348.25 L 1211.56 348.25" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="507.87" y="336.1" class="m-label t-edge" text-anchor="middle">Despliega imagen SHA en DEV (:8081)</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="325.75" cy="348.25" r="9" class="seq-number-bg"/>
+          <text x="325.75" y="348.25" class="m-label seq-number t-caption" text-anchor="middle">6</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="m1ac1a2__edge__Runner__GH__0" data-role="connector">
+        <path d="M 1211.56 391.55 L 325.75 391.55" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="1065.8" y="379.4" class="m-label t-edge" text-anchor="middle">Smoke Test curl.exe -f OK</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="1211.56" cy="391.55" r="9" class="seq-number-bg"/>
+          <text x="1211.56" y="391.55" class="m-label seq-number t-caption" text-anchor="middle">7</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__GH__Runner__1" data-role="connector">
+        <path d="M 325.75 434.85 L 1211.56 434.85" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="507.87" y="422.7" class="m-label t-edge" text-anchor="middle">Promueve mismo SHA a UAT (:8082)</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="325.75" cy="434.85" r="9" class="seq-number-bg"/>
+          <text x="325.75" y="434.85" class="m-label seq-number t-caption" text-anchor="middle">8</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="m1ac1a2__edge__Runner__GH__1" data-role="connector">
+        <path d="M 1211.56 478.15 L 325.75 478.15" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="1065.8" y="466" class="m-label t-edge" text-anchor="middle">Smoke Test curl.exe -f OK</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="1211.56" cy="478.15" r="9" class="seq-number-bg"/>
+          <text x="1211.56" y="478.15" class="m-label seq-number t-caption" text-anchor="middle">9</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__GH__Approver__0" data-role="connector">
+        <path d="M 325.75 521.45 L 1481.84 521.45" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="507.87" y="509.3" class="m-label t-edge" text-anchor="middle">Solicita aprobación manual (Environment: production)</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="325.75" cy="521.45" r="9" class="seq-number-bg"/>
+          <text x="325.75" y="521.45" class="m-label seq-number t-caption" text-anchor="middle">10</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__Approver__GH__0" data-role="connector">
+        <path d="M 1481.84 564.75 L 325.75 564.75" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="1346.7" y="552.6" class="m-label t-edge" text-anchor="middle">Aprueba despliegue</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="1481.84" cy="564.75" r="9" class="seq-number-bg"/>
+          <text x="1481.84" y="564.75" class="m-label seq-number t-caption" text-anchor="middle">11</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="m1ac1a2__edge__GH__Runner__2" data-role="connector">
+        <path d="M 325.75 608.05 L 1211.56 608.05" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="507.87" y="595.9" class="m-label t-edge" text-anchor="middle">Despliega mismo SHA en PROD (:8080)</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="325.75" cy="608.05" r="9" class="seq-number-bg"/>
+          <text x="325.75" y="608.05" class="m-label seq-number t-caption" text-anchor="middle">12</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="m1ac1a2__edge__Runner__GH__2" data-role="connector">
+        <path d="M 1211.56 651.35 L 325.75 651.35" class="m-path" marker-end="url(#m1ac1a2__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="1065.8" y="639.2" class="m-label t-edge" text-anchor="middle">Smoke Test curl.exe -f OK</text>
+        </g>
+        <g class="seq-number-badge">
+          <circle cx="1211.56" cy="651.35" r="9" class="seq-number-bg"/>
+          <text x="1211.56" y="651.35" class="m-label seq-number t-caption" text-anchor="middle">13</text>
+        </g>
+      </g>
+      <g class="m-node m-node--actor seq-actor" id="m1ac1a2__node__Dev" data-role="actor">
+        <circle cx="97.36" cy="50" r="13.5" class="m-shape seq-actor-icon-bg"/>
+        <circle cx="97.36" cy="47" r="4.5" class="m-path seq-actor-icon-line"/>
+        <path d="M 87.81 59.53 C 90 57.56, 93.46 56, 97.36 56 C 101.26 56, 104.73 57.56, 106.92 59.53" class="m-path seq-actor-icon-line"/>
+        <text x="97.36" y="84" class="m-label t-label" text-anchor="middle">Desarrollador</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="m1ac1a2__node__GH" data-role="actor">
+        <rect x="245.61" y="30" width="160.27" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="325.75" y="50" class="m-label t-label" text-anchor="middle">GitHub (PR / Main)</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="m1ac1a2__node__CI" data-role="actor">
+        <rect x="608.22" y="30" width="163.54" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="689.99" y="50" class="m-label t-label" text-anchor="middle">GitHub Actions (CI)</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="m1ac1a2__node__GHCR" data-role="actor">
+        <rect x="811.76" y="30" width="216.58" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="920.05" y="50" class="m-label t-label" text-anchor="middle">GitHub Container Registry</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="m1ac1a2__node__Runner" data-role="actor">
+        <rect x="1068.35" y="30" width="286.42" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="1211.56" y="50" class="m-label t-label" text-anchor="middle">Self-Hosted Runner (Windows/Floci)</text>
+      </g>
+      <g class="m-node m-node--actor seq-actor" id="m1ac1a2__node__Approver" data-role="actor">
+        <circle cx="1481.84" cy="50" r="13.5" class="m-shape seq-actor-icon-bg"/>
+        <circle cx="1481.84" cy="47" r="4.5" class="m-path seq-actor-icon-line"/>
+        <path d="M 1472.28 59.53 C 1474.48 57.56, 1477.94 56, 1481.84 56 C 1485.74 56, 1489.21 57.56, 1491.4 59.53" class="m-path seq-actor-icon-line"/>
+        <text x="1481.84" y="84" class="m-label t-label" text-anchor="middle">Revisor (Prod Gate)</text>
+      </g>
+      <g class="m-node m-node--actor seq-actor">
+        <circle cx="97.36" cy="704.35" r="13.5" class="m-shape seq-actor-icon-bg"/>
+        <circle cx="97.36" cy="701.35" r="4.5" class="m-path seq-actor-icon-line"/>
+        <path d="M 87.81 713.88 C 90 711.91, 93.46 710.35, 97.36 710.35 C 101.26 710.35, 104.73 711.91, 106.92 713.88" class="m-path seq-actor-icon-line"/>
+        <text x="97.36" y="738.35" class="m-label t-label" text-anchor="middle">Desarrollador</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="245.61" y="684.35" width="160.27" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="325.75" y="704.35" class="m-label t-label" text-anchor="middle">GitHub (PR / Main)</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="608.22" y="684.35" width="163.54" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="689.99" y="704.35" class="m-label t-label" text-anchor="middle">GitHub Actions (CI)</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="811.76" y="684.35" width="216.58" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="920.05" y="704.35" class="m-label t-label" text-anchor="middle">GitHub Container Registry</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="1068.35" y="684.35" width="286.42" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="1211.56" y="704.35" class="m-label t-label" text-anchor="middle">Self-Hosted Runner (Windows/Floci)</text>
+      </g>
+      <g class="m-node m-node--actor seq-actor">
+        <circle cx="1481.84" cy="704.35" r="13.5" class="m-shape seq-actor-icon-bg"/>
+        <circle cx="1481.84" cy="701.35" r="4.5" class="m-path seq-actor-icon-line"/>
+        <path d="M 1472.28 713.88 C 1474.48 711.91, 1477.94 710.35, 1481.84 710.35 C 1485.74 710.35, 1489.21 711.91, 1491.4 713.88" class="m-path seq-actor-icon-line"/>
+        <text x="1481.84" y="738.35" class="m-label t-label" text-anchor="middle">Revisor (Prod Gate)</text>
+      </g>
+    </g>
+  </g>
+</svg>

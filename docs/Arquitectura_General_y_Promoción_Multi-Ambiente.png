@@ -1,0 +1,136 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620.39 1209.3" width="620.39" height="1209.3" id="m1e59c7__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge--dotted .m-path,.mercat .m-edge--dotted{stroke-dasharray:2 3}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m1e59c7__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m1e59c7__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#m1e59c7__root .m-edge--dotted .m-path{stroke-dasharray:3 3}</style>
+  <style data-mercat-style="diagram">#m1e59c7__root .m-s0 .m-shape,#m1e59c7__root .m-s0 .m-path{fill:#f3e8ff;stroke:#9333ea;stroke-width:2px}#m1e59c7__root .m-s0 .m-label,#m1e59c7__root .m-s0.m-label{fill:#581c87}#m1e59c7__root .m-s1 .m-shape,#m1e59c7__root .m-s1 .m-path{fill:#eff6ff;stroke:#2563eb;stroke-width:2px}#m1e59c7__root .m-s1 .m-label,#m1e59c7__root .m-s1.m-label{fill:#1e3a8a}#m1e59c7__root .m-s2 .m-shape,#m1e59c7__root .m-s2 .m-path{fill:#e0f2fe;stroke:#0284c7;stroke-width:2px}#m1e59c7__root .m-s2 .m-label,#m1e59c7__root .m-s2.m-label{fill:#0c4a6e}#m1e59c7__root .m-s3 .m-shape,#m1e59c7__root .m-s3 .m-path{fill:#fef3c7;stroke:#d97706;stroke-width:2px}#m1e59c7__root .m-s3 .m-label,#m1e59c7__root .m-s3.m-label{fill:#78350f}#m1e59c7__root .m-s4 .m-shape,#m1e59c7__root .m-s4 .m-path{fill:#dcfce7;stroke:#16a34a;stroke-width:2px}#m1e59c7__root .m-s4 .m-label,#m1e59c7__root .m-s4.m-label{fill:#14532d}#m1e59c7__root.dark .m-s0 .m-shape,#m1e59c7__root.dark .m-s0 .m-path{fill:#39096e;stroke:#ae66ef}#m1e59c7__root.dark .m-s0 .m-label,#m1e59c7__root.dark .m-s0.m-label{fill:#f1f1f1}#m1e59c7__root.dark .m-s1 .m-shape,#m1e59c7__root.dark .m-s1 .m-path{fill:#09366f;stroke:#5b8af0}#m1e59c7__root.dark .m-s1 .m-label,#m1e59c7__root.dark .m-s1.m-label{fill:#f1f1f1}#m1e59c7__root.dark .m-s2 .m-shape,#m1e59c7__root.dark .m-s2 .m-path{fill:#0c4469;stroke:#1aaffd}#m1e59c7__root.dark .m-s2 .m-label,#m1e59c7__root.dark .m-s2.m-label{fill:#f1f1f1}#m1e59c7__root.dark .m-s3 .m-shape,#m1e59c7__root.dark .m-s3 .m-path{fill:#67540a;stroke:#f99b2e}#m1e59c7__root.dark .m-s3 .m-label,#m1e59c7__root.dark .m-s3.m-label{fill:#f1f1f1}#m1e59c7__root.dark .m-s4 .m-shape,#m1e59c7__root.dark .m-s4 .m-path{fill:#11642d;stroke:#28e26d}#m1e59c7__root.dark .m-s4 .m-label,#m1e59c7__root.dark .m-s4.m-label{fill:#f1f1f1}</style>
+  <g class="mercat mercat-flowchart" transform="translate(74.22, -35)">
+    <defs>
+      <marker id="m1e59c7__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-edge" id="m1e59c7__edge__Dev__CI__0" data-role="connector">
+      <path d="M 174.18 103.35 L 174.18 238.45" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m1e59c7__edge__CI__Build__0" data-role="connector">
+      <path d="M 82.64 293.6 L 82.64 412.25" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m1e59c7__edge__Build__DevEnv__0" data-role="connector">
+      <path d="M 162.82 467.4 L 162.82 586.05" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m1e59c7__edge__DevEnv__UatEnv__0" data-role="connector">
+      <path d="M 260.98 658.1 L 260.98 776.75" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m1e59c7__edge__UatEnv__ProdEnv__0" data-role="connector">
+      <path d="M 359.15 848.8 L 359.15 967.45" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge m-edge--dotted" id="m1e59c7__edge__SM__DevEnv__0" data-role="connector">
+      <path d="M 344.07 119.32 L 344.07 470.5 Q 344.07 476.5, 338.07 476.5 L 218.66 476.5 Q 212.66 476.5, 212.66 482.5 L 212.66 586.05" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge m-edge--dotted" id="m1e59c7__edge__SM__UatEnv__0" data-role="connector">
+      <path d="M 369.5 119.8 L 369.5 776.75" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge m-edge--dotted" id="m1e59c7__edge__SM__ProdEnv__0" data-role="connector">
+      <path d="M 394.93 119.32 L 394.93 179.25 Q 394.93 185.25, 400.93 185.25 L 459.99 185.25 Q 465.99 185.25, 465.99 191.25 L 465.99 967.45" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m1e59c7__edge__ProdEnv__S3__0" data-role="connector">
+      <path d="M 428.12 1039.5 L 428.12 1158.2" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m1e59c7__edge__ProdEnv__Obs__0" data-role="connector">
+      <path d="M 377.86 1039.5 L 377.86 1105.5 Q 377.86 1111.5, 371.86 1111.5 L 234.14 1111.5 Q 228.14 1111.5, 228.14 1117.5 L 228.14 1166.15" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m1e59c7__edge__UatEnv__Obs__0" data-role="connector">
+      <path d="M 309.31 848.8 L 309.31 1071.82 Q 309.31 1077.82, 303.31 1077.82 L 177.42 1077.82 Q 171.42 1077.82, 171.42 1083.82 L 171.42 1166.15" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m1e59c7__edge__DevEnv__Obs__0" data-role="connector">
+      <path d="M 162.82 658.1 L 162.82 1166.15" class="m-path" marker-end="url(#m1e59c7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--rect" id="m1e59c7__node__Dev" data-role="vertex">
+      <rect x="103.62" y="66.45" width="141.12" height="36.9" class="m-shape"/>
+      <text x="174.18" y="84.9" class="m-label t-label" text-anchor="middle">Ingeniero DevOps</text>
+    </g>
+    <g class="m-node m-node--cylinder m-s0" id="m1e59c7__node__SM" data-role="vertex">
+      <path d="M 284.74 60.47 L 284.74 109.33 A 84.76 10.47 0 0 0 454.26 109.33 L 454.26 60.47 Z" class="m-shape"/>
+      <ellipse cx="369.5" cy="60.47" rx="84.76" ry="10.47" class="m-shape"/>
+      <text x="369.5" y="95.37" class="m-label t-label" text-anchor="middle"><tspan x="369.5" dy="-8.45px">AWS Secrets Manager</tspan><tspan x="369.5" dy="16.9px">Floci :4566</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s1" id="m1e59c7__node__CI" data-role="vertex">
+      <rect x="-59.22" y="239.8" width="283.72" height="53.8" class="m-shape"/>
+      <text x="82.64" y="266.7" class="m-label t-label" text-anchor="middle"><tspan x="82.64" dy="-8.45px">GitHub Actions: CI</tspan><tspan x="82.64" dy="16.9px">terraform fmt/validate + Checkov + Trivy</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s1" id="m1e59c7__node__Build" data-role="vertex">
+      <rect x="-4.22" y="413.6" width="228.72" height="53.8" class="m-shape"/>
+      <text x="110.14" y="440.5" class="m-label t-label" text-anchor="middle"><tspan x="110.14" dy="-8.45px">Build &amp; Push GHCR</tspan><tspan x="110.14" dy="16.9px">Imagen Inmutable: sha-35c24db</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s2" id="m1e59c7__node__DevEnv" data-role="vertex">
+      <rect x="100.98" y="587.4" width="173.52" height="70.7" class="m-shape"/>
+      <text x="187.74" y="622.75" class="m-label t-label" text-anchor="middle"><tspan x="187.74" dy="-16.9px">Entorno DEV</tspan><tspan x="187.74" dy="16.9px">ECS :8081 / GPS :5056</tspan><tspan x="187.74" dy="16.9px">RDS dev-traccar-db</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s3" id="m1e59c7__node__UatEnv" data-role="vertex">
+      <rect x="247.47" y="778.1" width="173.52" height="70.7" class="m-shape"/>
+      <text x="334.23" y="813.45" class="m-label t-label" text-anchor="middle"><tspan x="334.23" dy="-16.9px">Entorno UAT</tspan><tspan x="334.23" dy="16.9px">ECS :8082 / GPS :5057</tspan><tspan x="334.23" dy="16.9px">RDS uat-traccar-db</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s4" id="m1e59c7__node__ProdEnv" data-role="vertex">
+      <rect x="315.6" y="968.8" width="174.77" height="70.7" class="m-shape"/>
+      <text x="402.99" y="1004.15" class="m-label t-label" text-anchor="middle"><tspan x="402.99" dy="-16.9px">Entorno PROD</tspan><tspan x="402.99" dy="16.9px">ECS :8080 / GPS :5055</tspan><tspan x="402.99" dy="16.9px">RDS prod-traccar-db</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s0" id="m1e59c7__node__Obs" data-role="vertex">
+      <rect x="45.99" y="1167.5" width="250.87" height="53.8" class="m-shape"/>
+      <text x="171.42" y="1194.4" class="m-label t-label" text-anchor="middle"><tspan x="171.42" dy="-8.45px">Observabilidad</tspan><tspan x="171.42" dy="16.9px">Prometheus + Loki + Grafana :3000</tspan></text>
+    </g>
+    <g class="m-node m-node--cylinder m-s0" id="m1e59c7__node__S3" data-role="vertex">
+      <path d="M 336.86 1169.97 L 336.86 1218.83 A 83.5 10.47 0 0 0 503.86 1218.83 L 503.86 1169.97 Z" class="m-shape"/>
+      <ellipse cx="420.36" cy="1169.97" rx="83.5" ry="10.47" class="m-shape"/>
+      <text x="420.36" y="1204.87" class="m-label t-label" text-anchor="middle"><tspan x="420.36" dy="-8.45px">S3 Bucket</tspan><tspan x="420.36" dy="16.9px">traccar-prod-backups</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="135.83" y="160.43" width="76.7" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="174.18" y="171.57" class="m-label t-edge" text-anchor="middle">Pull Request</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="41.86" y="342.45" width="81.55" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="82.64" y="353.6" class="m-label t-edge" text-anchor="middle">Merge a main</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="60.33" y="516.25" width="148.33" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="134.49" y="527.4" class="m-label t-edge" text-anchor="middle">Auto Deploy + Smoke Test</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="164.92" y="706.95" width="204.13" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="266.98" y="718.1" class="m-label t-edge" text-anchor="middle">Promoción mismo SHA + Smoke Test</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="313.06" y="890.5" width="116.17" height="36.6" rx="2" ry="2" class="m-pill-bg"/>
+      <text x="371.15" y="908.8" class="m-label t-edge" text-anchor="middle"><tspan x="371.15" dy="-7.15px">Aprobación Manual</tspan><tspan x="371.15" dy="14.3px">GitHub Environment</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="165.47" y="547.67" width="130.37" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="230.66" y="558.82" class="m-label t-edge" text-anchor="middle">Inyección Credenciales</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="304.32" y="480.5" width="130.37" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="369.5" y="491.65" class="m-label t-edge" text-anchor="middle">Inyección Credenciales</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="400.8" y="565.88" width="130.37" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="465.99" y="577.03" class="m-label t-edge" text-anchor="middle">Inyección Credenciales</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="366.25" y="1115.5" width="123.74" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="428.12" y="1126.65" class="m-label t-edge" text-anchor="middle">pg_dump + aws s3 cp</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="331.28" y="1064.35" width="93.16" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="377.86" y="1075.5" class="m-label t-edge" text-anchor="middle">Métricas y Logs</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="262.73" y="935.6" width="93.16" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="309.31" y="946.75" class="m-label t-edge" text-anchor="middle">Métricas y Logs</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="116.24" y="901.65" width="93.16" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="162.82" y="912.8" class="m-label t-edge" text-anchor="middle">Métricas y Logs</text>
+    </g>
+  </g>
+</svg>
