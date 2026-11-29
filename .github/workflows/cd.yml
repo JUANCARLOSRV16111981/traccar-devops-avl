@@ -7,6 +7,10 @@ on:
 env:
   IMAGE_NAME: ghcr.io/juancarlosrv16111981/traccar-avl
 
+concurrency:
+  group: cd-deployment
+  cancel-in-progress: true
+
 jobs:
   build-and-push:
     name: Build & Push Immutable Image (SHA)
@@ -38,6 +42,15 @@ jobs:
     runs-on: self-hosted
     steps:
       - uses: actions/checkout@v7
+      - name: Asegurar Floci activo
+        shell: powershell
+        run: |
+          $running = docker ps --filter "name=floci" --format "{{.Names}}"
+          if (-not $running) {
+            docker rm -f floci 2>$null
+            docker run -d --name floci -p 4566:4566 -v /var/run/docker.sock:/var/run/docker.sock floci/floci:latest
+            Start-Sleep -Seconds 10
+          }
       - name: Terraform Apply Dev
         shell: powershell
         working-directory: infra/envs/dev
@@ -59,6 +72,15 @@ jobs:
     runs-on: self-hosted
     steps:
       - uses: actions/checkout@v7
+      - name: Asegurar Floci activo
+        shell: powershell
+        run: |
+          $running = docker ps --filter "name=floci" --format "{{.Names}}"
+          if (-not $running) {
+            docker rm -f floci 2>$null
+            docker run -d --name floci -p 4566:4566 -v /var/run/docker.sock:/var/run/docker.sock floci/floci:latest
+            Start-Sleep -Seconds 10
+          }
       - name: Terraform Apply UAT
         shell: powershell
         working-directory: infra/envs/uat
@@ -81,6 +103,15 @@ jobs:
     environment: production
     steps:
       - uses: actions/checkout@v7
+      - name: Asegurar Floci activo
+        shell: powershell
+        run: |
+          $running = docker ps --filter "name=floci" --format "{{.Names}}"
+          if (-not $running) {
+            docker rm -f floci 2>$null
+            docker run -d --name floci -p 4566:4566 -v /var/run/docker.sock:/var/run/docker.sock floci/floci:latest
+            Start-Sleep -Seconds 10
+          }
       - name: Terraform Apply Prod
         shell: powershell
         working-directory: infra/envs/prod
