@@ -63,8 +63,7 @@ jobs:
       - name: Smoke Test Dev (Bonus B2)
         shell: powershell
         run: |
-          Start-Sleep -Seconds 30
-          curl.exe -f http://localhost:8081/api/server
+          curl.exe -f --retry 15 --retry-delay 10 --retry-all-errors http://localhost:8081/api/server
 
   deploy-uat:
     name: Promote to UAT (Same SHA)
@@ -93,8 +92,7 @@ jobs:
       - name: Smoke Test UAT (Bonus B2)
         shell: powershell
         run: |
-          Start-Sleep -Seconds 30
-          curl.exe -f http://localhost:8082/api/server
+          curl.exe -f --retry 15 --retry-delay 10 --retry-all-errors http://localhost:8082/api/server
 
   deploy-prod:
     name: Promote to Prod (Manual Approval)
@@ -124,5 +122,4 @@ jobs:
       - name: Smoke Test Prod (Bonus B2)
         shell: powershell
         run: |
-          Start-Sleep -Seconds 30
-          curl.exe -f http://localhost:8080/api/server
+          curl.exe -f --retry 15 --retry-delay 10 --retry-all-errors http://localhost:8080/api/server
